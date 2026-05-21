@@ -1,0 +1,8 @@
+Requirements:
+pytchat
+pydirectinput
+pyautogui
+tkinter
+time
+subprocess
+os
